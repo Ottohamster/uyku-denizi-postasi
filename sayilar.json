@@ -45,7 +45,20 @@
    "algoloji": "Santral sensitizasyon ve modülasyon",
    "farmakoloji": "Deksmedetomidin",
    "ydus": "Hemorajik şok ve hasar kontrol resüsitasyonu"
+  },
+  {
+   "sayi": 5,
+   "tarih": "2026-11-29",
+   "tarih_yazi": "29 Kasım 2026",
+   "html": "sayilar/sayi-05.html",
+   "pdf": "pdf/Uyku-Denizi-Postasi-Sayi-05.pdf",
+   "manset": "Sugammadeks ölümü azaltıyor mu? 16 RKÇ meta-analizi: henüz gösterilemedi",
+   "konu": "Preoperatif değerlendirme ve ASA sınıflaması",
+   "yogun_bakim": "Sıvılar ve vazopresörler",
+   "algoloji": "Multimodal analjezi ve ERAS",
+   "farmakoloji": "Sugammadeks",
+   "ydus": "Tuzak nöropatileri, miyofasiyal ağrı ve fibromiyalji"
   }
  ],
- "guncelleme": "2026-11-21T18:38:49Z"
+ "guncelleme": "2026-11-29T04:28:25Z"
 }
