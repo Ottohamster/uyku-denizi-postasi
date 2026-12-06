@@ -58,7 +58,20 @@
    "algoloji": "Multimodal analjezi ve ERAS",
    "farmakoloji": "Sugammadeks",
    "ydus": "Tuzak nöropatileri, miyofasiyal ağrı ve fibromiyalji"
+  },
+  {
+   "sayi": 6,
+   "tarih": "2026-12-06",
+   "tarih_yazi": "6 Aralık 2026",
+   "html": "sayilar/sayi-06.html",
+   "pdf": "pdf/Uyku-Denizi-Postasi-Sayi-06.pdf",
+   "manset": "Derin blok laparoskopide güvenliği artırdı mı? EURO-RELAX: ağır olaylarda anlamlı fark yok",
+   "konu": "IV anestezikler: propofol, ketamin, etomidat",
+   "yogun_bakim": "Oksijen tedavisi, YAKO, NIV",
+   "algoloji": "Parasetamol, NSAİİ, metamizol",
+   "farmakoloji": "Antikolinerjikler: atropin ve glikopirolat",
+   "ydus": "Akut pulmoner emboli"
   }
  ],
- "guncelleme": "2026-11-29T04:28:25Z"
+ "guncelleme": "2026-12-06T04:26:55Z"
 }
