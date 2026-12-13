@@ -71,7 +71,20 @@
    "algoloji": "Parasetamol, NSAİİ, metamizol",
    "farmakoloji": "Antikolinerjikler: atropin ve glikopirolat",
    "ydus": "Akut pulmoner emboli"
+  },
+  {
+   "sayi": 7,
+   "tarih": "2026-12-13",
+   "tarih_yazi": "13 Aralık 2026",
+   "html": "sayilar/sayi-07.html",
+   "pdf": "pdf/Uyku-Denizi-Postasi-Sayi-07.pdf",
+   "manset": "80 yaş üstünde indüksiyon sonrası hipotansiyon: remimazolam ve etomidat propofole göre daha az düşürdü",
+   "konu": "Benzodiazepinler ve sedasyon",
+   "yogun_bakim": "ARDS",
+   "algoloji": "Opioidler ve HKA",
+   "farmakoloji": "Ondansetron ve 5-HT3 antagonistleri",
+   "ydus": "Akut herpes zoster ve postherpetik nevralji"
   }
  ],
- "guncelleme": "2026-12-06T04:26:55Z"
+ "guncelleme": "2026-12-13T04:26:40Z"
 }
