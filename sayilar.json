@@ -84,7 +84,20 @@
    "algoloji": "Opioidler ve HKA",
    "farmakoloji": "Ondansetron ve 5-HT3 antagonistleri",
    "ydus": "Akut herpes zoster ve postherpetik nevralji"
+  },
+  {
+   "sayi": 8,
+   "tarih": "2026-12-20",
+   "tarih_yazi": "20 Aralık 2026",
+   "html": "sayilar/sayi-08.html",
+   "pdf": "pdf/Uyku-Denizi-Postasi-Sayi-08.pdf",
+   "manset": "Derlenmede Buzlu Dondurma Taburculuğu Hızlandırmadı, Ama Antiemetik Kullanımı Biraz Azaldı",
+   "konu": "İnhalasyon anestezikleri ve MAC",
+   "yogun_bakim": "Analjezi, sedasyon, deliryum",
+   "algoloji": "Adjuvanlar: ketamin, lidokain, gabapentinoid",
+   "farmakoloji": "Deksametazon ve perioperatif kortikosteroidler",
+   "ydus": "Yoğun bakımda astım ve KOAH alevlenmesi"
   }
  ],
- "guncelleme": "2026-12-13T04:26:40Z"
+ "guncelleme": "2026-12-20T04:25:36Z"
 }
