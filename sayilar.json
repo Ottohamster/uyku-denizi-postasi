@@ -97,7 +97,20 @@
    "algoloji": "Adjuvanlar: ketamin, lidokain, gabapentinoid",
    "farmakoloji": "Deksametazon ve perioperatif kortikosteroidler",
    "ydus": "Yoğun bakımda astım ve KOAH alevlenmesi"
+  },
+  {
+   "sayi": 9,
+   "tarih": "2026-12-27",
+   "tarih_yazi": "27 Aralık 2026",
+   "html": "sayilar/sayi-09.html",
+   "pdf": "pdf/Uyku-Denizi-Postasi-Sayi-09.pdf",
+   "manset": "Avuç İçi Terlemesi, Cerrahi Uyarana Verilen Yanıtı Nabızdan Daha İyi Yakaladı",
+   "konu": "Opioidler",
+   "yogun_bakim": "Ventilatörden ayırma",
+   "algoloji": "Postoperatif epidural analjezi",
+   "farmakoloji": "Heparin ve protamin",
+   "ydus": "Girişimsel ağrı tedavisi: tanısal bloklar, sempatik bloklar, nörolizis"
   }
  ],
- "guncelleme": "2026-12-20T04:25:36Z"
+ "guncelleme": "2026-12-27T04:17:40Z"
 }
